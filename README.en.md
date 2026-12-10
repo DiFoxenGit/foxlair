@@ -8,7 +8,7 @@
 
 The app connects over SSH, installs an agent and then walks you through setup:
 protection, Docker, VPN, dashboard. Modules are added with one click. It runs on Windows, Android and Linux
-and looks like the rest of the DiFoxen family — in the Fox Brand design.
+with the Fox Brand design.
 
 <br>
 
@@ -52,7 +52,7 @@ Nothing changes without your confirmation.
 
 ## 🎨 Fox Brand
 
-Since 0.3.0 FoxLair looks like every DiFoxen app: the shared fox mark, font, buttons, dialogs and motion.
+Since 0.3.0 FoxLair has used Fox Brand for its buttons, dialogs and motion.
 The three old styles are replaced by **three brand palettes**, each with a **light, dark or system theme**.
 You choose on the first step, and the choice carries over to the server page.
 
@@ -189,19 +189,20 @@ flowchart LR
 ## 📥 Download
 
 The latest version is on the [Releases](https://github.com/DiFoxenGit/foxlair/releases/latest) page and at
-[foxlair.ru](https://foxlair.ru). Files of version 0.3.1:
+[foxlair.ru](https://foxlair.ru).
+In 0.4.3 you can update the agent from the server dashboard or the About screen. FoxLair confirms the agent version after restart.
+
+Files for version 0.4.3:
 
 | Platform | File | Use it for |
 |---|---|---|
-| 🪟 Windows | [`FoxLair-0.3.1-windows-x64-setup.exe`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-windows-x64-setup.exe) | The installer — for most people |
-| 🪟 Windows | [`FoxLair-0.3.1-windows-x64.msi`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-windows-x64.msi) | Companies and group policies |
-| 🤖 Android | [`FoxLair-0.3.1-android.apk`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-android.apk) | arm64 — almost every phone |
-| 🤖 Android | [`FoxLair-0.3.1-android-universal.apk`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-android-universal.apk) | All architectures, a bigger file |
-| 🐧 Linux | [`FoxLair-0.3.1-linux-amd64.deb`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-linux-amd64.deb) | Debian, Ubuntu |
-| 🐧 Linux | [`FoxLair-0.3.1-linux-x86_64.rpm`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-linux-x86_64.rpm) | Fedora, openSUSE |
-| 🐧 Linux | [`FoxLair-0.3.1-linux-x86_64.AppImage`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-linux-x86_64.AppImage) | Other distributions, no install |
+| 🪟 Windows | [`FoxLair-0.4.3-windows-x64-setup.exe`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-windows-x64-setup.exe) | The installer — for most people |
+| 🤖 Android | [`FoxLair-0.4.3-android.apk`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-android.apk) | Release APK |
+| 🐧 Linux | [`FoxLair-0.4.3-linux-amd64.deb`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-linux-amd64.deb) | Debian, Ubuntu |
+| 🐧 Linux | [`FoxLair-0.4.3-linux-x86_64.rpm`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-linux-x86_64.rpm) | Fedora, openSUSE |
+| 🐧 Linux | [`FoxLair-0.4.3-linux-x86_64.AppImage`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-linux-x86_64.AppImage) | Other distributions, no install |
 
-Checksums are in [`SHA256SUMS`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/SHA256SUMS):
+Checksums are in [`SHA256SUMS`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/SHA256SUMS):
 `sha256sum -c SHA256SUMS --ignore-missing`.
 
 ### Install
@@ -225,7 +226,7 @@ package. The server agent updates itself — the server page offers it.
 
 - glibc 2.34 or newer and WebKitGTK 4.1.
 - Install `.deb` and `.rpm` with `apt` or `dnf` — dependencies come along.
-- Make the `.AppImage` executable: `chmod +x FoxLair-0.3.1-linux-x86_64.AppImage`.
+- Make the `.AppImage` executable: `chmod +x FoxLair-0.4.3-linux-x86_64.AppImage`.
 - The app does not update itself on Linux: install the new package over the old one.
 - The tray is a system menu with the same items as the Windows panel.
 
@@ -258,7 +259,7 @@ Found a vulnerability? Use a [private report](https://github.com/DiFoxenGit/foxl
 
 <br>
 
-In 0.3.0 they were replaced by the Fox Brand palettes, the shared look of all DiFoxen apps. Your old style moves
+In 0.3.0 they were replaced by the Fox Brand palettes. Your old style moves
 over by itself: it becomes the Toffee palette, and your theme and language stay. You can pick another palette in
 settings at any time.
 
