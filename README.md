@@ -8,7 +8,7 @@
 
 Приложение подключается по SSH, ставит агента и дальше ведёт настройку в понятном мастере:
 защита, Docker, VPN, дашборд. Модули добавляются одним нажатием. Работает на Windows, Android и Linux
-и выглядит как всё семейство приложений DiFoxen — в оформлении Fox Brand.
+в оформлении Fox Brand.
 
 <br>
 
@@ -52,7 +52,7 @@
 
 ## 🎨 Fox Brand
 
-С версии 0.3.0 FoxLair выглядит как все приложения DiFoxen: общий знак-лис, шрифт, кнопки, окна и анимации.
+С версии 0.3.0 FoxLair использует оформление Fox Brand для кнопок, окон и анимаций.
 Вместо прежних трёх стилей — **три палитры** бренда, и в каждой **светлая, тёмная или системная тема**.
 Выбор делается на первом шаге и переносится на страницу сервера.
 
@@ -189,19 +189,19 @@ flowchart LR
 ## 📥 Скачать
 
 Последняя версия — на странице [релизов](https://github.com/DiFoxenGit/foxlair/releases/latest) и на [foxlair.ru](https://foxlair.ru).
-Файлы версии 0.3.1:
+В 0.4.3 обновление агента можно запустить с главной страницы сервера или из раздела «О программе». После перезапуска FoxLair подтверждает версию агента.
+
+Файлы версии 0.4.3:
 
 | Платформа | Файл | Для чего |
 |---|---|---|
-| 🪟 Windows | [`FoxLair-0.3.1-windows-x64-setup.exe`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-windows-x64-setup.exe) | Установщик — для большинства |
-| 🪟 Windows | [`FoxLair-0.3.1-windows-x64.msi`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-windows-x64.msi) | Для компаний и групповых политик |
-| 🤖 Android | [`FoxLair-0.3.1-android.apk`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-android.apk) | arm64 — почти все телефоны |
-| 🤖 Android | [`FoxLair-0.3.1-android-universal.apk`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-android-universal.apk) | Все архитектуры, файл крупнее |
-| 🐧 Linux | [`FoxLair-0.3.1-linux-amd64.deb`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-linux-amd64.deb) | Debian, Ubuntu |
-| 🐧 Linux | [`FoxLair-0.3.1-linux-x86_64.rpm`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-linux-x86_64.rpm) | Fedora, openSUSE |
-| 🐧 Linux | [`FoxLair-0.3.1-linux-x86_64.AppImage`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/FoxLair-0.3.1-linux-x86_64.AppImage) | Другие дистрибутивы, без установки |
+| 🪟 Windows | [`FoxLair-0.4.3-windows-x64-setup.exe`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-windows-x64-setup.exe) | Установщик — для большинства |
+| 🤖 Android | [`FoxLair-0.4.3-android.apk`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-android.apk) | APK из выпуска |
+| 🐧 Linux | [`FoxLair-0.4.3-linux-amd64.deb`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-linux-amd64.deb) | Debian, Ubuntu |
+| 🐧 Linux | [`FoxLair-0.4.3-linux-x86_64.rpm`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-linux-x86_64.rpm) | Fedora, openSUSE |
+| 🐧 Linux | [`FoxLair-0.4.3-linux-x86_64.AppImage`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/FoxLair-0.4.3-linux-x86_64.AppImage) | Другие дистрибутивы, без установки |
 
-Суммы файлов — в [`SHA256SUMS`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.3.1/SHA256SUMS):
+Суммы файлов — в [`SHA256SUMS`](https://github.com/DiFoxenGit/foxlair/releases/download/v0.4.3/SHA256SUMS):
 `sha256sum -c SHA256SUMS --ignore-missing`.
 
 ### Установка
@@ -225,7 +225,7 @@ flowchart LR
 
 - glibc 2.34 или новее и WebKitGTK 4.1.
 - `.deb` и `.rpm` ставьте через `apt` или `dnf` — зависимости подтянутся сами.
-- `.AppImage` достаточно сделать исполняемым: `chmod +x FoxLair-0.3.1-linux-x86_64.AppImage`.
+- `.AppImage` достаточно сделать исполняемым: `chmod +x FoxLair-0.4.3-linux-x86_64.AppImage`.
 - Приложение на Linux не обновляется само: новую версию ставят пакетом поверх.
 - Трей — системное меню с теми же пунктами, что панель на Windows.
 
@@ -276,7 +276,7 @@ flowchart LR
 
 <br>
 
-В 0.3.0 их заменили палитры Fox Brand — общего оформления всех приложений DiFoxen. Прежний стиль переносится
+В 0.3.0 их заменили палитры Fox Brand. Прежний стиль переносится
 сам: он становится палитрой Toffee, а тема и язык остаются прежними. Другую палитру можно выбрать в настройках
 в любой момент.
 
