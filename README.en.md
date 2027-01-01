@@ -4,11 +4,12 @@
 
 <br>
 
-**Enter your server details — FoxLair turns it into a secured personal cloud.**
+**A personal cloud on your own server**
 
-The app connects over SSH, installs an agent and then walks you through setup:
-protection, Docker, VPN, dashboard. Modules are added with one click. It runs on Windows, Android and Linux
-with the Fox Brand design.
+Connect over SSH, verify the server fingerprint and review the installation plan.
+Use FoxLair on your computer or phone to monitor resource usage, read service logs and manage modules.
+
+[Download 0.4.3 for Windows, Linux or Android](#-download) · [Русский](README.md)
 
 <br>
 
@@ -33,7 +34,7 @@ with the Fox Brand design.
 
 ## 🎯 What it is
 
-You have a VPS or a home server but no desire to learn Linux administration. FoxLair does the work:
+You need a VPS or home server, SSH access and an independent way to verify the server fingerprint.
 
 | | |
 |---|---|
@@ -48,13 +49,38 @@ You have a VPS or a home server but no desire to learn Linux administration. Fox
 | 📱 **Runs everywhere** | Windows, Android and Linux: install the agent and manage the server from your desk or on the move |
 
 A fox guide named **Tail** explains every step: what will happen, why it helps and what the risk is.
-Nothing changes without your confirmation.
+Review the proposed changes before installation.
+
+## 🖥 Server page
+
+In **0.4.3**, the dashboard offers agent updates. You can also check the agent version in Settings under About. In VPN, select a device to see its traffic over the past 6 or 24 hours.
+
+![FoxLair 0.4.3 dashboard with resource usage, service status and an agent update prompt](docs/screenshots/0.4.3/dashboard-en.png)
 
 ## 🎨 Fox Brand
 
-Since 0.3.0 FoxLair has used Fox Brand for its buttons, dialogs and motion.
-The three old styles are replaced by **three brand palettes**, each with a **light, dark or system theme**.
-You choose on the first step, and the choice carries over to the server page.
+Choose a language, palette and theme on the first screen. Then enter your server address and choose a sign-in method. The wizard stacks the fields on narrow screens.
+
+<table>
+<tr><td width="74%" valign="top"><img src="docs/screenshots/0.4.3/welcome-en.png" alt="First launch with language, palette and theme controls" width="100%"></td><td width="26%" valign="top"><img src="docs/screenshots/0.4.3/connect-en.png" alt="SSH connection form in a narrow viewport" width="100%"></td></tr>
+</table>
+
+Captured in a browser using the 0.4.3 interface. The server name, metrics and agent versions are sample data. The narrow view shows the responsive layout.
+
+## 🦊 Tail
+
+Tail is the Fox Brand mascot and your guide. He greets you right after the agent is installed, then sits in the corner
+of the wizard and explains what each step does. He speaks politely, is honest about risks, and his speech bubble
+never covers the buttons. Hints can be turned off in settings at any time.
+
+## 🧭 Tray
+
+On desktop FoxLair lives in the tray: Open FoxLair, Settings…, Check for updates… and Quit FoxLair.
+On Windows a right click opens the Fox Brand panel in your palette; on Linux it is a system menu with the same items.
+Closing the window hides to the tray by default; launch at sign-in and start minimized are on the first wizard step.
+
+<details>
+<summary>Design archive for 0.3.0 · palettes, Tail and tray</summary>
 
 <table>
 <tr>
@@ -74,13 +100,6 @@ You choose on the first step, and the choice carries over to the server page.
 </tr>
 </table>
 
-| Setting | Options |
-|---|---|
-| 🎨 Palette | Toffee · Cocoa · Forest |
-| 🌗 Theme | System · Light · Dark |
-| ✨ Motion | System · Full · Reduced — reduced removes movement, colors still change smoothly |
-| 🌐 Language | Русский · English |
-
 <table>
 <tr>
 <td width="65%"><img src="docs/screenshots/first-launch-toffee-dark.png" alt="First launch: language, palette, theme, motion and window behaviour"></td>
@@ -91,11 +110,6 @@ You choose on the first step, and the choice carries over to the server page.
 <td align="center"><sub>The same choice on the phone</sub></td>
 </tr>
 </table>
-
-### On the phone
-
-The interface is laid out separately for desktop, tablet and phone: on the phone sections sit at the bottom
-and dialogs become bottom sheets.
 
 <table>
 <tr>
@@ -110,12 +124,6 @@ and dialogs become bottom sheets.
 </tr>
 </table>
 
-## 🦊 Tail
-
-Tail is the Fox Brand mascot and your guide. He greets you right after the agent is installed, then sits in the corner
-of the wizard and explains what each step does. He speaks politely, is honest about risks, and his speech bubble
-never covers the buttons. Hints can be turned off in settings at any time.
-
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/tail-greeting-toffee-light.png" alt="Tail greets you after the agent is installed"></td>
@@ -126,12 +134,6 @@ never covers the buttons. Hints can be turned off in settings at any time.
 <td align="center"><sub>A hint in the corner of the wizard</sub></td>
 </tr>
 </table>
-
-## 🧭 Tray
-
-On desktop FoxLair lives in the tray: Open FoxLair, Settings…, Check for updates… and Quit FoxLair.
-On Windows a right click opens the Fox Brand panel in your palette; on Linux it is a system menu with the same items.
-Closing the window hides to the tray by default; launch at sign-in and start minimized are on the first wizard step.
 
 <table>
 <tr>
@@ -146,12 +148,6 @@ Closing the window hides to the tray by default; launch at sign-in and start min
 </tr>
 </table>
 
-## 🖥 Server page
-
-Dashboard, modules, settings, console and service logs — all on one page served by the agent on your server.
-
-<div align="center"><img src="docs/screenshots/server-toffee-light.png" alt="Server dashboard: load, memory, disk and services" width="88%"></div>
-
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/settings-appearance-cocoa-light.png" alt="Server settings: language, Tail hints, palette, theme, motion"></td>
@@ -162,6 +158,8 @@ Dashboard, modules, settings, console and service logs — all on one page serve
 <td align="center"><sub>Console and service logs — a dark island in any theme</sub></td>
 </tr>
 </table>
+
+</details>
 
 ## ⚙️ How it works
 
@@ -209,8 +207,8 @@ Checksums are in [`SHA256SUMS`](https://github.com/DiFoxenGit/foxlair/releases/d
 
 1. Download the file for your system from the table above.
 2. Run it and pick language, palette and theme.
-3. Enter the server address, user and password from your hosting provider.
-4. Confirm the server fingerprint and wait for the agent — everything else happens on the server page.
+3. Enter the server address and username, then choose a password or an SSH key.
+4. Compare the fingerprint with the one in your hosting console. If they differ, stop. After installation, continue on the server page.
 
 **Server requirements:** Ubuntu 22.04 or 24.04 LTS, x86_64 or ARM64, 512 MB RAM and 2 GB free space.
 The internet during installation is needed by your device, not by the server: the app downloads the agent
@@ -252,7 +250,27 @@ package. The server agent updates itself — the server page offers it.
 
 Found a vulnerability? Use a [private report](https://github.com/DiFoxenGit/foxlair/security/advisories/new) — see [SECURITY.md](SECURITY.md).
 
+## 🗺 Roadmap
+
+The current release includes the SSH setup wizard, signed agent updates, a module store, VPN, storage, game servers, home automation, a console and service logs. The VPN view supports AmneziaWG and VLESS and reports traffic by device.
+
+Photo and video libraries and a macOS build are planned. The [download table](#-download) lists the available installers.
+
 ## ❓ FAQ
+
+<details>
+<summary><b>What happens to services already running on my server?</b></summary>
+
+The wizard checks the server and presents a plan before installation. If an existing web server occupies ports 80 or 443, resolve the conflict before installing Caddy.
+
+</details>
+
+<details>
+<summary><b>How do I reconnect from a new computer?</b></summary>
+
+Use the server password you set during installation to request access for the new device. Keep it in a safe place. This password is separate from the SSH credentials used for initial setup.
+
+</details>
 
 <details>
 <summary><b>Where did the Graphite, Glass and Terminal styles go?</b></summary>
